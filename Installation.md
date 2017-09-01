@@ -2,7 +2,7 @@ Goto
 https://github.com/HurricanKai/Blacksmith/releases
 and get the latest version that fits your minecraft version.
 if there isnt one, please [create an issue](https://github.com/HurricanKai/Blacksmith/issues).
-put the jar into your /plugins folder (spigot).
+put the jar into your /plugins folder.
 
 restart your server.
 
