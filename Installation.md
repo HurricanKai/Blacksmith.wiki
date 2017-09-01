@@ -11,12 +11,6 @@ create an npc using
 /npc create This is my name
 ~~~~
 
-then do
-~~~~
-/npc select
-~~~~
-while looking at the npc
-
 now just do
 ~~~~
 /trait blacksmith
